@@ -4,8 +4,6 @@ A separate ComfyUI node that is the rgthree Power Lora Loader with an HTML tab s
 Rows behave exactly like the original. Tabs only filter which rows are visible; every row
 stays in the stack and keeps its `on` state.
 
-![Tabbed Power Lora Loader: tab strip wrapped to a second line, K2T path prefix active in the chooser](docs/screenshot.png)
-
 ## Requirements
 
 - ComfyUI with `addDOMWidget` support (verified on 0.47.0 / frontend 1.61.13).
@@ -78,10 +76,13 @@ original behavior.
 ## Install
 
 ```bash
-ln -s ~/.openclaw/workspace/projects/comfyui-tabbed-power-lora-loader \
-      ~/ComfyUI/custom_nodes/tabbed-power-lora-loader
-# restart ComfyUI
+git clone https://github.com/edulov71/comfyui-tabbed-power-lora-loader.git \
+  ~/ComfyUI/custom_nodes/comfyui-tabbed-power-lora-loader
 ```
+
+or download the repository as a ZIP and unpack that folder into `custom_nodes/`
+(the folder containing `__init__.py` must sit directly inside `custom_nodes/`).
+Restart ComfyUI afterwards.
 
 The node appears as `Tabbed Power Lora Loader` under `loaders`.
 
