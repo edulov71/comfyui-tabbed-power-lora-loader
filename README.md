@@ -75,14 +75,33 @@ original behavior.
 
 ## Install
 
+**Prerequisite:** [rgthree-comfy](https://github.com/rgthree/rgthree-comfy) installed
+(the frontend reuses its widget helpers).
+
+**Option A: ComfyUI-Manager.** This pack is not in the Manager registry yet, so a name
+search will not find it; use the URL path: Manager menu → *Install via URL* → paste
+`https://github.com/edulov71/comfyui-tabbed-power-lora-loader.git` → restart ComfyUI.
+
+**Option B: Git.** From your ComfyUI root folder, wherever it lives:
+
 ```bash
-git clone https://github.com/edulov71/comfyui-tabbed-power-lora-loader.git \
-  ~/ComfyUI/custom_nodes/comfyui-tabbed-power-lora-loader
+cd ComfyUI/custom_nodes
+git clone https://github.com/edulov71/comfyui-tabbed-power-lora-loader.git
 ```
 
-or download the repository as a ZIP and unpack that folder into `custom_nodes/`
-(the folder containing `__init__.py` must sit directly inside `custom_nodes/`).
-Restart ComfyUI afterwards.
+Windows portable installs: the same directory is
+`ComfyUI_windows_portable\ComfyUI\custom_nodes`.
+
+**Option C: ZIP.** Download the ZIP from this repository and unpack it into
+`custom_nodes/` so the final layout is exactly
+
+```
+ComfyUI/custom_nodes/comfyui-tabbed-power-lora-loader/__init__.py
+```
+
+If the extracted folder carries a suffix like `-main`, rename it.
+
+Restart ComfyUI in every case: custom nodes load at startup.
 
 The node appears as `Tabbed Power Lora Loader` under `loaders`.
 
